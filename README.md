@@ -3,13 +3,13 @@
 A tiny (~2kb gzipped) platform for JavaScript creative coding.
 
 <p align="center">
-<a target="_blank" href="http://soulwire.github.io/sketch.js/examples/drawing.html"><img width="24.5%" src="http://soulwire.github.io/sketch.js/examples/img/drawing.jpg"></a>
-<a target="_blank" href="http://soulwire.github.io/sketch.js/examples/particles.html"><img width="24.5%" src="http://soulwire.github.io/sketch.js/examples/img/particles.jpg"></a>
-<a target="_blank" href="http://soulwire.github.com/Plasmatic-Isosurface/"><img width="24.5%" src="http://soulwire.github.io/sketch.js/examples/img/plasma.jpg"></a>
-<a target="_blank" href="http://soulwire.github.com/Muscular-Hydrostats/"><img width="24.5%" src="http://soulwire.github.io/sketch.js/examples/img/tentacles.jpg"></a>
+<a target="_blank" href="https://soulwire.github.io/sketch.js/examples/drawing.html"><img width="24.5%" src="https://soulwire.github.io/sketch.js/examples/img/drawing.jpg"></a>
+<a target="_blank" href="https://soulwire.github.io/sketch.js/examples/particles.html"><img width="24.5%" src="https://soulwire.github.io/sketch.js/examples/img/particles.jpg"></a>
+<a target="_blank" href="https://soulwire.github.io/Plasmatic-Isosurface/"><img width="24.5%" src="https://soulwire.github.io/sketch.js/examples/img/plasma.jpg"></a>
+<a target="_blank" href="https://soulwire.github.io/Muscular-Hydrostats/"><img width="24.5%" src="https://soulwire.github.io/sketch.js/examples/img/tentacles.jpg"></a>
 </p>
 
-A few examples from the [showcase](http://soulwire.github.com/sketch.js/)
+A few examples from the [showcase](https://soulwire.github.io/sketch.js/)
 
 ### Start Coding Faster
 
@@ -35,7 +35,7 @@ Sketch.create({
 })
 ````
 
-[See it in action](http://jsfiddle.net/soulwire/7wtbm/)
+[See it in action](https://jsfiddle.net/soulwire/7wtbm/)
 
 ### The Highlights
 
@@ -43,8 +43,8 @@ Sketch.create({
  * The `mouse` property is also the first element of the `touches` array and vice versa, so you can code to one standard and get touch and multi-touch support for free.
  * The `update` and `draw` loops run on the browser animation frame and can `stop` and `start` whenever you like.
  * You get fast access to `Math` functions and constants, plus extras like range and array enabled `random`, `map` and `lerp`.
- * Simple and configurable. You can even bring your own `context`, so it works well with libraries like [THREE](http://threejs.org/).
+ * Simple and configurable. You can even bring your own `context`, so it works well with libraries like [THREE](https://threejs.org/).
 
 ### The Rest
 
-For more information, check out the [getting started guide](https://github.com/soulwire/sketch.js/wiki/Getting-Started), the [API](https://github.com/soulwire/sketch.js/wiki/API), the many examples in the [showcase](http://soulwire.github.com/sketch.js/) and the full [source](https://github.com/soulwire/sketch.js/blob/master/js/sketch.js).
+For more information, check out the [getting started guide](https://github.com/soulwire/sketch.js/wiki/Getting-Started), the [API](https://github.com/soulwire/sketch.js/wiki/API), the many examples in the [showcase](https://soulwire.github.io/sketch.js/) and the full [source](https://github.com/soulwire/sketch.js/blob/master/js/sketch.js).
